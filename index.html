@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Workout</title>
+<meta name="description" content="Science-based lifting: your gym, a generated plan, live logging and progression - synced between your devices.">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Workout">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'self'; form-action 'none'">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="kit.css?v=5ddea300d7">
+<link rel="stylesheet" href="app.css?v=5ddea300d7">
+</head>
+<body>
+<div class="shell">
+  <main class="main">
+    <header class="top"><div class="bar">
+      <div class="lead"><button class="icon-btn" id="btn-settings" aria-label="Settings"></button></div>
+      <div class="small" id="small">Today</div>
+      <div class="trail" id="trail"></div>
+    </div></header>
+    <div class="large"><div class="eyebrow" id="eyebrow"></div><h1 class="h1" id="title">Today</h1></div>
+    <div class="wrap" id="page"></div>
+  </main>
+</div>
+<nav class="tabbar" aria-label="Views"><div class="tabbar-in" id="tabbar"></div></nav>
+
+<section class="page" id="workout-page" role="dialog" aria-modal="true" aria-labelledby="wk-title" aria-hidden="true" hidden>
+  <header class="page-bar wk-bar">
+    <button class="icon-btn boxed" id="wk-min" aria-label="Minimize workout"></button>
+    <div class="wk-head"><h1 class="h2" id="wk-title">Workout</h1><div class="eyebrow" id="wk-clock">0:00</div></div>
+    <button class="btn sm accent" id="wk-finish">Finish</button>
+  </header>
+  <div class="page-body" id="wk-body"></div>
+</section>
+
+<section class="page" id="settings-page" role="dialog" aria-modal="true" aria-labelledby="settings-title" aria-hidden="true" hidden>
+  <header class="page-bar"><h1 class="h1" id="settings-title">Settings</h1><button class="icon-btn boxed" id="settings-close" aria-label="Close settings"></button></header>
+  <div class="page-body" id="settings-body"></div>
+</section>
+
+<div class="timer-dock" id="timer" data-squircle aria-live="polite" hidden></div>
+
+<script src="kit.js?v=5ddea300d7"></script>
+<script src="docsync.js?v=5ddea300d7"></script>
+<script src="progress.js?v=5ddea300d7"></script>
+<script src="engine.js?v=5ddea300d7"></script>
+<script src="api.js?v=5ddea300d7"></script>
+<script src="plates.js?v=5ddea300d7"></script>
+<script src="dnd.js?v=5ddea300d7"></script>
+<script src="timers.js?v=5ddea300d7"></script>
+<script src="app.js?v=5ddea300d7"></script>
+<script src="workout.js?v=5ddea300d7"></script>
+<script src="body.js?v=5ddea300d7" defer></script>
+</body>
+</html>
